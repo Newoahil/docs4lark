@@ -19,14 +19,28 @@ compatibility:
   opencode: ">=1.0.0"
 
 tools:
+  # 可执行命令
   - name: lark-cli
     required: true
   - name: git
     required: true
   - name: gh
     required: false
-  - name: team-sync-prd
-    required: false
+
+skills:
+  # 必需前置能力：缺失时停止，不假设已安装
+  required:
+    - lark-shared
+    - lark-wiki
+    - lark-doc
+    - lark-base
+  # 可选能力：按流程按需使用
+  optional:
+    - lark-drive
+    - team-sync-prd
+    - ttx-feat2dev
+    - ttx-dev2main
+    - ttx-pr4commits
 
 permissions:
   network: true

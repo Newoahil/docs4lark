@@ -1,0 +1,34 @@
+schema_version: 1
+
+name: lark-dev-sync
+version: 0.1.0
+description: lark-dev-sync（docs4lark 项目）个人开发同步 SOP：接入并复用飞书需求表/PRD/任务表，关联与回填 PRD，按已确认 PRD 拆开发任务并给分工草案，生成协作者 handoff prompt，手动同步个人进度；写前预览确认、写后回读，复用官方 lark-cli 与 lark-* skills。
+entrypoint: SKILL.md
+
+author: docs4lark
+license: internal
+
+tags:
+  - docs4lark
+  - lark
+  - feishu
+  - sync
+  - sop
+
+compatibility:
+  opencode: ">=1.0.0"
+
+tools:
+  - name: lark-cli
+    required: true
+  - name: git
+    required: true
+  - name: gh
+    required: false
+  - name: team-sync-prd
+    required: false
+
+permissions:
+  network: true
+  shell: true
+  write_files: true

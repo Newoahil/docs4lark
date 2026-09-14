@@ -1,0 +1,58 @@
+# Credentials & secrets
+.env
+.env.*
+*.env
+credentials*
+*credential*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets*
+
+# Lark / Feishu local auth & tokens
+.lark/
+.lark-cli/
+lark-token*
+*.token
+
+# Local config (machine-specific)
+.opencode/
+local.*
+config.local.*
+*.local.yaml
+*.local.yml
+*.local.json
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs & temp files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Build artifacts
+dist/
+build/

@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:99018a41b2d3b32f109e6cd9d803fe90c3300ad3ae05d104cb14e082e7127918",
+  "claims": [
+    {
+      "id": "claim_6fc4a8b5d95a457bac05157c2b773da4",
+      "statement": "lark-dev-sync 是 docs4lark 的首个 Skill，只做流程编排，复用官方 lark-cli 与 lark-* Skills，不重写 OAuth、token 管理与 API 调用。",
+      "evidence": [
+        {
+          "resource": "repo://skills/lark-dev-sync/SKILL.md#L8-L8",
+          "version": "repo-lines-v1:sha256:b4afb84b2b81238720372e5232366d8f0e2d8800dbc920cc25508ef58525cfd4:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjRhZmI4NGIyYjgxMjM4NzIwMzcyZTUyMzIzNjZkOGYwZTJkODgwMGRiYzkyMGNjMjU1MDhlZjU4NTI1Y2ZkNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjRhZmI4NGIyYjgxMjM4NzIwMzcyZTUyMzIzNjZkOGYwZTJkODgwMGRiYzkyMGNjMjU1MDhlZjU4NTI1Y2ZkNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzczMmE0MTE3ODFjNzE3OTNhZTQ0MzQ2OTNiM2QyODQ1NmVjODM5NGYwYzM5ODMxMDk0OWMwMzhkZWFlZjFkZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDJkNjI5YjM1NDY4NWZlYTdmZjczZDRlMDAyOTI2MTdkODY5ZWIzYTAzMjVmYWQ5NmUzMDU5ZWJhNGE3MTdmMCJ9"
+        },
+        {
+          "resource": "repo://skills/lark-dev-sync/manifest.yaml#L5-L5",
+          "version": "repo-lines-v1:sha256:678283f5431d9dcb49dfd57bcf4899a1c7cf47f42597d263dba2423c45adf290:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjc4MjgzZjU0MzFkOWRjYjQ5ZGZkNTdiY2Y0ODk5YTFjN2NmNDdmNDI1OTdkMjYzZGJhMjQyM2M0NWFkZjI5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjc4MjgzZjU0MzFkOWRjYjQ5ZGZkNTdiY2Y0ODk5YTFjN2NmNDdmNDI1OTdkMjYzZGJhMjQyM2M0NWFkZjI5MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzMxNzRiODU5ZGE1ZDAxNTFiNDAwYmU4YjA0Mjg4MGI1MWVhOGQwY2Q3OTZhNDI2ZDU1ZGJkZDM3MmE0YWZmNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODRkMmM0NDk3NjRlMWU4OTQ5NzVjOTQ2ZjAwMWY4Yzk0NzM5NmQ3NGQ5MDg5MDJhMDI2OGM2ZjNmNmVkMmIyZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1074644c8a9249c78084e5bdb0bb0ad6",
+      "statement": "Skill 的必需前置能力是 lark-cli 与 lark-shared / lark-wiki / lark-doc / lark-base；缺失时停止，不假设已安装，也不自动安装。",
+      "evidence": [
+        {
+          "resource": "repo://skills/lark-dev-sync/SKILL.md#L36-L63",
+          "version": "repo-lines-v1:sha256:f77973f1dbda6fbc843b7760a67229150e539f3bdf8337752ebd5014458dd989:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3YjNlODJlZmQwMjE1MWNlNTQ1MDUwZGFkN2ZlZDRhNzVkMWI5MTJmYTY3ZDY5NTg3Y2Q3YjA3ZDc0ZWQ5ZTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzNjJmNWQ0YjI1M2RmNmZlNWQ3ZThlYjVjYTYzZjE3YWIwNjE2NzAyYjQzN2NlNjMyNzA0YzYxNzI0MjcwNWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM5ZWIwOTA5MjdmY2U1NTgwODMwZjgzNmVmZGUxYTNiZmRmYjBmNjE5MWMxODk5ODg2MTg2NGZmM2E1MzdlMTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIyZjBkNTMwZmQ5OTY2M2Q3ODA5MWU2MDlmMzdiNTA0YzhkMjU0YzRlOWRiMmZkZjcyOWE1YzJhYWQyMTlhYmEifQ"
+        },
+        {
+          "resource": "repo://skills/lark-dev-sync/manifest.yaml#L21-L43",
+          "version": "repo-lines-v1:sha256:f109c2cecdf619d437c41d8a1c686c8b9f8bb41a8bcc10efa0ed5565aa0ae5de:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhYzJiYzdmNzU5YTBlOWZiNWI1NzdkODIxMmYyZTVhZjlhMzMxYTZjNzcxYWRiOTE0NWFkNzYxOWI4OGMyMjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI0OTAzNmQwYTdjMTczMThjMjZmNzE2NDQ3NWNmMDQwMmFmOTU1NTdlZDE0MjZhNjA2MmM3N2E1OWIyOGJjOTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMxYjljOGNlMTg0ZWExMWZlYWFjMjhkOGFjMDY3OTlkY2YxMzI1ZjAwZmJmNWExODNmZDc5NjdkNWUyODlkYzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIxZWU4ZjM3NmQ3NTA0MjU4YzIxYzYwMWYwYTVjMGEyNzdhNDJjZTExOTU2Zjc2Nzg1YjA1N2FjYjk4NTg1NjMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_86b5edc03e4343d49fc3ed38bd6b76ea",
+      "statement": "流程 0 区分 CLI 与身份 token 状态；bot ready 且 user expired 不视为已认证，bot 身份的空成功也不得解释为资源为空。",
+      "evidence": [
+        {
+          "resource": "repo://skills/lark-dev-sync/SKILL.md#L65-L90",
+          "version": "repo-lines-v1:sha256:bccda0794b4ffb2ad9b07a426345f20774e1818d630e6b99ec835d07498675d5:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3ZDMyMTMyMmU1NTZjYzM2ZjY1MjI0NzNjNGZhYzAwZmJhZTAxMzMwMDg3MGVkNzg4M2U5OGU1MDRiMjMxZjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyNzgxMDEyODU0YmE4MTM4OWRkN2JmYWM0MTc4ZjFlNjBhMzFhZGRjNTU0YTAyNzY4YWZhN2E1NmJmYTlhMjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBkZTAzZjFhMDc2OTRlODM0N2QyOGRjY2U5NjQ0OGFlYmUzOTZiMTgwYjUyZWNhZTkwYjM0NDdkNzI4YjdkNTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIyYjQ4MjM2NGZiZGQzZTJlNGQ0NWVhM2VlY2VmZTJjZTY1MTE4MGIwNWNmZjUyYzc4NGRhMTk1Nzg4NDQyNjAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ae471e9cb8724df39ccf78c8249e7d3d",
+      "statement": "资源按 lark-wiki 解析出的 obj_type 路由：bitable 走 lark-base，docx 走 lark-doc，不支持的类型明确停止，不按链接外观猜测。",
+      "evidence": [
+        {
+          "resource": "repo://skills/lark-dev-sync/SKILL.md#L133-L146",
+          "version": "repo-lines-v1:sha256:7902ac1bff3bfde608b9190ef72d4f7266610a2f75187d31ae5a4808635737db:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZjYzU3MzZmYTA0MWNlYmVhNmZjMmU5YzcxMDk2MTEzYWRjOWZmY2RiNjM4N2M4Mzg5OTU4NjgyOTA1YzM2YjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2NTY4ZWM0NmYyODU1MmIyNWEwNjY4ZTM5N2E0OWVmZTg5NTBlZDM0MjFmNjcyYzYyYjkyODE4NmMyYWM0MWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMwMGQ1NzQ4OGYwZGI3NmNmMzY4MzFhNDE0MzcxY2ZjYTQ1OGVhNDJkOGRkOWUzMjJiNzI5MjYzNjQ1OTQzNTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA2OWEzZDBhZGJiMmZhYzYyYzI4M2Q2ZmZiMzg2ZDM2YzYxNjAyNDc0YjgzY2VkYjQzY2RjMTU0ZTZjZmIxNTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8e4c07c6d16144e2980a23496568bd20",
+      "statement": "唯一匹配前必须分页读到结束；分页失败或被截断时禁止匹配、查重和写入；过滤与写入按字段 schema 编码。",
+      "evidence": [
+        {
+          "resource": "repo://skills/lark-dev-sync/SKILL.md#L94-L101",
+          "version": "repo-lines-v1:sha256:ef9701e86ff2db9f683ac3fdb31b8a14dcf9bd564849056a1d30ffa4888af5c3:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjBiNWIzYzI2ZDcyZmQyNzUyNTRlMDA2MTVhODJkYjQwNjZkYzE5MmFkZTc3YmMzNmY0YzVlZGJlMGMzMzJjMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzA3MDI0YjgyNDQ4OWI4NjAwOTdiNjA1OTRkNWYzYWZkNmFmMWVkYmNiNTAwYjNkYTdhZTc4NDk4NTc3ZjAwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjJiNDgyMzY0ZmJkZDNlMmU0ZDQ1ZWEzZWVjZWZlMmNlNjUxMTgwYjA1Y2ZmNTJjNzg0ZGExOTU3ODg0NDI2MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTk4MGM2OTc1NTA4NDBhMzdhMzlhY2MzZTQ3YTU2YmRiNTBmZmNlNGU0NGJkZTQyNTI5OWVhYzYzMzI0ZDQ5MSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c3ee8240ec5a42a4b8c556332ac24d8d",
+      "statement": "所有飞书写操作遵循唯一定位 → 预览 → 确认 → 写前重读 → 最小写 → 回读六步；写前预览绑定具体变更，写后必须回读。",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L16-L21",
+          "version": "repo-lines-v1:sha256:fb7d4ae32f60a2c22c298a2d1e4f7bf330878bf7fa8dab108013a21e6ff28398:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU3NjAzNDhkZjJmY2UzOGFkZDRjNmYwMjhkYWRiMThhYTc1NjgwYjI0MzIzN2NhNmUxNTE4ZjZmMzcyYTlmMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzhhNjQyYmU5M2Y5OTg1NGQ5YzJlYzNiYWRiZGUxYzQxMTA2NTAyOTMzMGE5Mzg1N2IyZjIzOWU4NjU5ZWIwYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmMxOWQ2YzY3MDkxZTg3N2RhYmZiNDQzOGRmM2Y1NzkzNDQyMTVlNzZlNjllOTEyODdmMGI1ZjNlZjZhN2RiNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWFkNjE0YTk4OGVmOGVlZjNjNjAyOTA2NDVjZWY2OTkyYjhjZjZkMTNiYzVmZWNlMzkyNzkzYjYwY2Q0NzJlNSJ9"
+        },
+        {
+          "resource": "repo://skills/lark-dev-sync/SKILL.md#L244-L244",
+          "version": "repo-lines-v1:sha256:55c07a2839592a4f5b513f4681e9c3c81ab8370612e731dff0d257f1971b38fd:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTVjMDdhMjgzOTU5MmE0ZjViNTEzZjQ2ODFlOWMzYzgxYWI4MzcwNjEyZTczMWRmZjBkMjU3ZjE5NzFiMzhmZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTVjMDdhMjgzOTU5MmE0ZjViNTEzZjQ2ODFlOWMzYzgxYWI4MzcwNjEyZTczMWRmZjBkMjU3ZjE5NzFiMzhmZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzA3NjAzMDJiYmFkM2M2OWQzZWQ3YTVkNGJkNDNkYWFkNDkyNDZhZmYyMzU2OWNjMjAxMTQzNjQyM2ZmOGNjMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWFlMDA2NjM0YmJhYjA0NDE4ODVlYTRjMWEzZjRiZWQwODgxYmZmMjMwYWQ1MmY5ZjUxMjk4OTg0MTIzZWNmYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0f97d3387747402bb242c64b75291b86",
+      "statement": "状态规则：PR 创建不等于完成，merge 到 dev 不等于测试完成，merge 到 main 不等于上线；需求整体状态仅人工确认后更新。",
+      "evidence": [
+        {
+          "resource": "repo://skills/lark-dev-sync/SKILL.md#L109-L118",
+          "version": "repo-lines-v1:sha256:8d620bdf88e80eb7b00c1b26b0e3eb39d42a1e1b11cd36d2899d6f6177245917:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNiMTU3YWUyYTE2YWMzNzFhZmUwNWE4ODc1ZDQ1NjVjOGQ4MmQwMWY3YjEzZTgxMzA0N2ZiNjg1ODQ4N2RjYTgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM0M2U3ZWQxYTU5MzBhYzYxOTZhY2Y4Y2VlODkwYmMzYmFmMzBmMzRmYmZmOWFkMTE1NGIzNjUwNzMwNTY3ZDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYyZmFhMzcyZGMyODRhNGMyZjE2OWNlYzg5N2MwZTQ0OTRmN2VlYjZiMWI2ZDc5ZmU0ODUyY2U4NzU5YjYxZTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU0OGQzNzdlMmIyZmFjYzQ4OWEzYWU1NzE2ODdhMGQ5ODQ1MTVmNmQwY2I0ODdkY2M4ZDg0MzVlN2YxYzBhZGUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5dd08a952f774da98822ec9ec7ef7063",
+      "statement": "回填团队共享表前必须先读取文档协作成员与公开链接范围；仅本人可见的链接禁止回填。",
+      "evidence": [
+        {
+          "resource": "repo://skills/lark-dev-sync/SKILL.md#L156-L159",
+          "version": "repo-lines-v1:sha256:35cec6ad4c6bf7f65f19fa1eb9110432dd06d81662540f455610043a8aeb43c5:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTVkYzRmMDdlZWNkNmFjZTc0OTMxYThhMWJiNDE1YmM1YTkyZTg0NzU4YWExOTY3OGUxN2RkM2M3ZDBjYjJiZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjE3MDA1MmMxZjZmZmE2YTg0OWVjYmMxZjY0NTNmOGJmNWVkZjFlNDQyZmIwZjc2M2MzZTVmMWQxOWJmMjgxOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDI3ODg5ZjQyMWU5NGI1NTI1YTdiYTA0NmIzODhkMzY3NGJhYjQ4NzExYTA2NmIzODU5ZTJlMWZiZDFkMjZhMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjM3NDc1ZDIxNzM2NDdkYTJiNmQ5MWMyZDExOWUwNTE0OTljMzk1ZjEyNDEwYzVjNTY3OTVlNTA4MzBlMjM0ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_53cb3aee21154af69ed68694ca11bd30",
+      "statement": "分工流程先过判断门：单一跟进人或单一任务不生成分工；仅有协作者人数时用占位成员，真实负责人写入前经 contact 确认，open_id 不进入 handoff prompt。",
+      "evidence": [
+        {
+          "resource": "repo://skills/lark-dev-sync/SKILL.md#L172-L184",
+          "version": "repo-lines-v1:sha256:c4986687e92eabbfc502ef9e88fc4de7cb1e11da8fcf06bee889caa43e3f2941:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0ZDczODcxZGRjZWJhZjc4NzBjYmE0NDk3Yjc3ZGUxZjcwNWRhOGI3OGNmMWI4ZDRjNGI3ZjJjYjRkMjM1MjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4MzdhYzVkMzk4NTUzYzIzN2M2MDEzNWFkMDBmZDE1NTdjNzJmYjE2OTZhNTFkZTZjOGU0YmVhYzQ0MDFjM2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRlOGMzN2Y3YjE3Y2YyYTRhY2JiMzU1OGU0OGNlNGJhNGJmOWMzMzFhMmIzM2JhZDUzOGM5ZmU3Mzk0N2NhNzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEwMTUxMmQ0MWJkZjk2MTQzZDkyMmY1MjVhZTNhMmFlNGFhNDU3MGZhOGEyNDUwNzY4ZTg2YTgxYmI3YTBjNzAifQ"
+        },
+        {
+          "resource": "repo://skills/lark-dev-sync/SKILL.md#L186-L204",
+          "version": "repo-lines-v1:sha256:be29898805b07d2b23a9f0c82db08af605b333c408c6fa419c6f62be5a707496:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExMzdhYjdkZWU1ZGE5MTdmZDU5MTlhZTgwOTEwY2QxOWI3MDM5NzQ0YjljMTAyNDMwM2JlZDhmNDA5YWJiMzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmYWMyYTQ1MGJlOTkxYzQ3ODgxMzRmZGM0MmFlODQxY2Y3MTdhOWNlNWI5ZTM5ZTBiMmE0MmIwOWU1Y2I2MDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQyNzdjMjU4M2Q5NmRkZmE0ODNiYjBhYTFjMTY1NzQzM2I4ZThmYWNiYWQwMGYyYjI5ODhlNzIwNmZhZGMxNWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ4MmU0OGJjZTViMDU3MTZjOWMxZDMzM2YyOTE1MjhlNjQ2M2ViYzUxZmQ5NmQxZDE2YmQ3YTcyZGJlYzJhNjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_572985046e80435c99ed212ca14a4932",
+      "statement": "进度同步仅手动触发，不自动 commit / push / merge / 创建 PR，不自动通知，也不主动发起同步。",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L20-L20",
+          "version": "repo-lines-v1:sha256:6ace452b17da957e3b6c777934c28b42b662b4fcee1012933dec48baacb1a728:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmFjZTQ1MmIxN2RhOTU3ZTNiNmM3Nzc5MzRjMjhiNDJiNjYyYjRmY2VlMTAxMjkzM2RlYzQ4YmFhY2IxYTcyOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmFjZTQ1MmIxN2RhOTU3ZTNiNmM3Nzc5MzRjMjhiNDJiNjYyYjRmY2VlMTAxMjkzM2RlYzQ4YmFhY2IxYTcyOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWQ1MDhmYjIxNzRjZDdlMTUxOTU0YmVhNTQ1MzRjZmNmNTFlYWI1YTEwZDU5ZDU1ZTA4ZjgxMmNiY2VmODE1NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTM3OTk1YTk5Y2Q1NzcxYzY2ZDNlOTkwY2IyNzRjYTI4MzFiNjhlOGJiN2FmYzE0ODhkZTI1MGVlOWQxMmVlOCJ9"
+        },
+        {
+          "resource": "repo://skills/lark-dev-sync/SKILL.md#L204-L218",
+          "version": "repo-lines-v1:sha256:6ad662f4118d0b183391dd65885f93a4530b59159f4443dfdffc3f02aa1e2ea0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmYWMyYTQ1MGJlOTkxYzQ3ODgxMzRmZGM0MmFlODQxY2Y3MTdhOWNlNWI5ZTM5ZTBiMmE0MmIwOWU1Y2I2MDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5Mjk3NWIzNzAwM2QwYTNmMjI0NmJjZTBjMGM4OGI0MDliMDcxZjU0NTA0NGM4NDk0NWViMGFjNTE5NDA2MWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVkODczZDdjOTc4MGViOTQxYThhZWQyY2RiMzMzMWIzMDU2OTIxZTc1ZDM0NjkyY2EwZjU4ZmEzMDZhZjI1NjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA2MGZkYTczNjFmYjM3MjdmMzlkYzM0OTg0NjVkZTcyYzAwODk4OGM0ZmU3MjcwNmU4NzAzNmNhOWM4YWU3MzIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c00f609a224643d6bf872faa5cd1d3ca",
+      "statement": "SKILL.md 的 frontmatter 与 manifest.yaml 的 name 和 description 必须完全一致，name 即目录名 lark-dev-sync。",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L9-L9",
+          "version": "repo-lines-v1:sha256:7bebaf55224737769636cc8e3eec4ff5dcb819950366dde919aeadf651dc34e7:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2JlYmFmNTUyMjQ3Mzc3Njk2MzZjYzhlM2VlYzRmZjVkY2I4MTk5NTAzNjZkZGU5MTlhZWFkZjY1MWRjMzRlNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2JlYmFmNTUyMjQ3Mzc3Njk2MzZjYzhlM2VlYzRmZjVkY2I4MTk5NTAzNjZkZGU5MTlhZWFkZjY1MWRjMzRlNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTAxMzg4YmZkNmEzMzEwOWE3ZWU0NjBkMjJjYTFkNmExNzBiNzA3NjgwMmQ5NmY2YzI0N2U3MGNmM2FiNTRkMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDZiZTBmMGQ5MWUzY2IwMTM1NDE2MzlmZTkyNTUxNzU5MTgwNDhkZTVlNDExMTM2ZGYzY2VhMzRmNDQ0ODU1ZiJ9"
+        },
+        {
+          "resource": "repo://skills/lark-dev-sync/SKILL.md#L1-L4",
+          "version": "repo-lines-v1:sha256:c0149448b90a11d9b2434a5a778f2cc1ce692c95ad1e668d756031db121cb6e3:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzljNzg0NzhjOTcxODdiZWZkZjBmM2FkYjdiYWRjNTAxODNjZDAyOWJjZWEzNTliZTc2NmRkY2EwZDUwODBmZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzljNzg0NzhjOTcxODdiZWZkZjBmM2FkYjdiYWRjNTAxODNjZDAyOWJjZWEzNTliZTc2NmRkY2EwZDUwODBmZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzczMmE0MTE3ODFjNzE3OTNhZTQ0MzQ2OTNiM2QyODQ1NmVjODM5NGYwYzM5ODMxMDk0OWMwMzhkZWFlZjFkZCJ9"
+        },
+        {
+          "resource": "repo://skills/lark-dev-sync/manifest.yaml#L1-L6",
+          "version": "repo-lines-v1:sha256:e38d732fd901a636fab5fc9ac0d6d17847f91f956e1ea556baba9500aba189af:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGY5MjQ5ZThkMGZmMzdjMDUxZGU3YTdhNTYzOTFlMmQ4ZmQ0MzYyMjUwMmNiNDdiM2ZhYjk5MGU2ZGM0ZjNlMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWI2NGUwNzI5NjQ4YjhiNzk2NTQ1ODZjNDkzNGI3YmYzMWJkMzAyMjE3M2YyMmNkOTYxOWJhNGQxMjVjMWFjMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODBjZGY2ZjVhMTdhNjcyNTdlMWFiOTZkMzc2NDZlZjYxOTdmMDYwNjRhNjA3M2M5NGUwNzc1ZTczNjBmOGE4ZSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T18:55:18.306Z"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/overview.md": {
+      "pageVersion": "sha256:edeb4a93db4dad2321bd57ee4c487813ee4b1edde7cd41099f93c2046f008dd2",
+      "completedBy": "claude-code",
+      "completedRunId": "0a644886-e08b-45c6-994f-140a5f04419a",
+      "gitHead": "1f400779877214f0e29aaf9e1842b625446658fb",
+      "sourceFingerprint": "sha256:0f9509d7c2a37232c85238a00e240d174fddb09b95dcdbdf826b8903cca3f804"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:a8f155b10b86addc892dc1b738742e20f13fa4dc7623e14b8436d26df2e61fdf",
+      "completedBy": "claude-code",
+      "completedRunId": "0a644886-e08b-45c6-994f-140a5f04419a",
+      "gitHead": "1f400779877214f0e29aaf9e1842b625446658fb",
+      "sourceFingerprint": "sha256:0f9509d7c2a37232c85238a00e240d174fddb09b95dcdbdf826b8903cca3f804"
+    },
+    "/openwiki/skills/lark-dev-sync.md": {
+      "pageVersion": "sha256:99018a41b2d3b32f109e6cd9d803fe90c3300ad3ae05d104cb14e082e7127918",
+      "completedBy": "claude-code",
+      "completedRunId": "0a644886-e08b-45c6-994f-140a5f04419a",
+      "gitHead": "1f400779877214f0e29aaf9e1842b625446658fb",
+      "sourceFingerprint": "sha256:0f9509d7c2a37232c85238a00e240d174fddb09b95dcdbdf826b8903cca3f804"
+    }
+  }
+}

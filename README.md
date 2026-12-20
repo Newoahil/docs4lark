@@ -19,12 +19,20 @@ docs4lark/
 ├── AGENTS.md                          # 项目级协作规则
 ├── .gitignore                         # 忽略凭证、本地配置、临时文件
 ├── docs/
+│   ├── adr/                           # 架构决策记录（MADR 4，README 为索引）
 │   └── 飞书开发同步Skill开发方案.md     # 首个 Skill 的 PRD / 开发方案（历史方案文档）
+├── openwiki/                          # 仓库内 OpenWiki 导航记忆（由 OpenWiki 生成）
 └── skills/
     └── lark-dev-sync/
         ├── SKILL.md                   # Skill 正文（frontmatter + SOP 流程）
         └── manifest.yaml              # Skill 元数据（name / version / description 等）
 ```
+
+## 项目记忆与治理
+
+- [docs/adr/](docs/adr/README.md)：架构决策记录（MADR 4）。影响架构、对外契约、数据/权限边界或长期约定的决定写在这里；`0000` 为格式采用记录，后续从 `0001` 起编号。
+- [openwiki/index.md](openwiki/index.md)：仓库内导航记忆，按项目概览、Skill 与流程组织，由 OpenWiki 生命周期维护。
+- 本仓库是个人仓库，上述记忆随仓库提交，不依赖仓库外的私有知识库。
 
 ## Skill 一览
 
